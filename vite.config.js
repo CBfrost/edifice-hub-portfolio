@@ -2,7 +2,7 @@ import { defineConfig } from 'vite';
 import { resolve } from 'path';
 
 export default defineConfig({
-  base: '/edifice-hub-portfolio/',
+  base: '/EdificeInfraITHub.dev/',
   root: '.',
   publicDir: 'public',
   build: {
